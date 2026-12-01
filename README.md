@@ -585,6 +585,7 @@ AI platforms for writing, chatting, content generation, and productivity.
 | 9 | [Tools-AI.online](https://www.tools-ai.online/) | Collection of free AI-powered tools for text, image, and code generation. |
 | 10 | [TopAI.tools](https://topai.tools/) | Comprehensive AI tool directory with reviews and comparisons. |
 | 11 | [Toolify.ai](https://www.toolify.ai/) | AI tools directory with 15,000+ tools and daily new additions. |
+| 12 | [Kite](https://kite.new/) | Agent-first design canvas where AI agents like Claude and Cursor draw real, editable UI layers via MCP. |
 
 ---
 
